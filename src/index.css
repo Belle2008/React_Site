@@ -1,0 +1,21 @@
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #e5faff;
+ background: rgba(44, 53, 19, 0.98);
+}
+
+*{
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:rgba(44, 53, 19, 0.98);
+}
+
+button {
+  font-family: inherit;
+}
+
